@@ -1,5 +1,7 @@
 .devenv*
 .direnv
 
+/result
+
 /node_modules
 /dist
