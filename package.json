@@ -1,0 +1,29 @@
+{
+  "name": "now-playing",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon --exec ts-node ./src/index.ts",
+    "build": "tsc -p .",
+    "start": "node dist/index.ts"
+  },
+  "bin": {
+    "np": "./dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "colorlip": "^1.0.0",
+    "fft.js": "^4.0.4",
+    "sharp": "^0.35.6"
+  }
+}
